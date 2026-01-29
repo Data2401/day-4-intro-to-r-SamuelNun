@@ -1,6 +1,6 @@
 ---
 title: "Intro To R Activity"
-author: "Dr. Shoemaker"
+author: "Samuel Nunez"
 date: "DATA 2401"
 output: 
   html_document: 
